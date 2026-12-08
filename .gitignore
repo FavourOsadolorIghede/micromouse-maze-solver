@@ -1,0 +1,17 @@
+# MATLAB autosave and cache files
+*.asv
+*.m~
+*.autosave
+slprj/
+*.mex*
+
+# Excel files exported by the app (results/ is kept on purpose)
+/micromouse_results_*.xlsx
+
+# Saved mazes in the repository root
+/*.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
